@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bewerbungs-Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="subtitle">Web-App Projekt</p>
+      <h1>Bewerbungs-Tracker</h1>
+      <p>
+        Eine kleine Web-App zur Verwaltung von Bewerbungen für Praxispartner.
+      </p>
+    </section>
+
+    <section class="form-section">
+      <h2>Neue Bewerbung hinzufügen</h2>
+
+      <form id="applicationForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="company">Firma</label>
+            <input type="text" id="company" placeholder="z.B. Webit" required />
+          </div>
+
+          <div class="form-group">
+            <label for="position">Position / Bereich</label>
+            <input type="text" id="position" placeholder="z.B. Medieninformatik" required />
+          </div>
+
+          <div class="form-group">
+            <label for="status">Status</label>
+            <select id="status">
+              <option value="Beworben">Beworben</option>
+              <option value="Antwort erhalten">Antwort erhalten</option>
+              <option value="Vorstellungsgespräch">Vorstellungsgespräch</option>
+              <option value="Absage">Absage</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Datum</label>
+            <input type="date" id="date" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Notizen</label>
+          <textarea id="notes" placeholder="z.B. Ansprechpartner, nächste Schritte ..."></textarea>
+        </div>
+
+        <button type="submit">Bewerbung hinzufügen</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Meine Bewerbungen</h2>
+
+        <select id="filterStatus">
+          <option value="Alle">Alle anzeigen</option>
+          <option value="Beworben">Beworben</option>
+          <option value="Antwort erhalten">Antwort erhalten</option>
+          <option value="Vorstellungsgespräch">Vorstellungsgespräch</option>
+          <option value="Absage">Absage</option>
+        </select>
+      </div>
+
+      <div id="applicationList" class="application-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
